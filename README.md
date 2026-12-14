@@ -2,6 +2,11 @@
 
 ![Hand-drawn chart, brass compass and wind lines on a parchment field plate](docs/visuals/ink-meridian-hero.svg)
 
+[![Live demo](https://img.shields.io/badge/Pages-live-566849)](https://brajesh31-dev.github.io/ink-meridian-ui/)
+[![GitHub release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-594054)](https://github.com/brajesh31-dev/ink-meridian-ui/releases/tag/v1.0.0)
+[![Download the npm-format archive](https://img.shields.io/badge/Package-tarball-94612f)](https://github.com/brajesh31-dev/ink-meridian-ui/releases/download/v1.0.0/brajesh31-dev-ink-meridian-ui-1.0.0.tgz)
+[![MIT License](https://img.shields.io/badge/License-MIT-2c645e)](https://github.com/brajesh31-dev/ink-meridian-ui/blob/c01f8b3b89cf827ebc7acf66f218ac8e1fb60169/LICENSE)
+
 **Eight instruments from a fictional surveyor's desk.** Pull a bearing around a compass rose, flip an atlas plate, or connect harbours with a length of red thread. Native Web Components with warm ink, paper grain and brass, authored by [Brajesh Kumar](https://github.com/brajesh31-dev).
 
 [Live survey desk](https://brajesh31-dev.github.io/ink-meridian-ui/) · [Quickstart](#quickstart) · [Documentation](docs/README.md) · [Distribution](docs/distribution.md) · [Custom elements manifest](custom-elements.json) · [GitHub releases](https://github.com/brajesh31-dev/ink-meridian-ui/releases)

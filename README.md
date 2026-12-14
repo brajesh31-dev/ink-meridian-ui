@@ -4,7 +4,7 @@
 
 **Eight instruments from a fictional surveyor's desk.** Pull a bearing around a compass rose, flip an atlas plate, or connect harbours with a length of red thread. Native Web Components with warm ink, paper grain and brass, authored by [Brajesh Kumar](https://github.com/brajesh31-dev).
 
-[Live survey desk](https://brajesh31-dev.github.io/ink-meridian-ui/) · [Quickstart](#quickstart) · [Documentation](docs/README.md) · [Distribution](docs/distribution.md)
+[Live survey desk](https://brajesh31-dev.github.io/ink-meridian-ui/) · [Quickstart](#quickstart) · [Documentation](docs/README.md) · [Distribution](docs/distribution.md) · [Custom elements manifest](custom-elements.json) · [GitHub releases](https://github.com/brajesh31-dev/ink-meridian-ui/releases)
 
 | **8 instruments** | **8 standalone demos** | **9 package manifests** | **MIT** |
 | --- | --- | --- | --- |

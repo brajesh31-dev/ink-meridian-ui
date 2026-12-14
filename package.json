@@ -1,0 +1,61 @@
+{
+  "name": "@brajesh31-dev/ink-meridian-ui",
+  "version": "1.0.0",
+  "description": "Eight warm ink and brass cartography instruments built as original Web Components.",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ink-meridian-ui.git"
+  },
+  "homepage": "https://brajesh31-dev.github.io/ink-meridian-ui/",
+  "bugs": {
+    "url": "https://github.com/brajesh31-dev/ink-meridian-ui/issues"
+  },
+  "exports": {
+    ".": "./ink-meridian-ui.js",
+    "./paper-compass": "./paper-compass/paper-compass.js",
+    "./longitude-resolver": "./longitude-resolver/longitude-resolver.js",
+    "./atlas-hinge": "./atlas-hinge/atlas-hinge.js",
+    "./terrain-rating": "./terrain-rating/terrain-rating.js",
+    "./waypoint-thread": "./waypoint-thread/waypoint-thread.js",
+    "./contour-scale": "./contour-scale/contour-scale.js",
+    "./tide-gate": "./tide-gate/tide-gate.js",
+    "./legend-lens": "./legend-lens/legend-lens.js"
+  },
+  "files": [
+    "ink-meridian-ui.js",
+    "README.md",
+    "LICENSE",
+    "NOTICE",
+    "custom-elements.json",
+    "paper-compass/paper-compass.js",
+    "longitude-resolver/longitude-resolver.js",
+    "atlas-hinge/atlas-hinge.js",
+    "terrain-rating/terrain-rating.js",
+    "waypoint-thread/waypoint-thread.js",
+    "contour-scale/contour-scale.js",
+    "tide-gate/tide-gate.js",
+    "legend-lens/legend-lens.js"
+  ],
+  "keywords": [
+    "cartography",
+    "web-components",
+    "animation",
+    "ui",
+    "accessible"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build": "node scripts/build.mjs",
+    "pack": "node scripts/pack.mjs",
+    "test:browser": "node test/browser.cjs"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "@brajesh31-dev/ink-meridian-ui-legend-lens",
+  "version": "1.0.0",
+  "description": "Glide a brass-rimmed lens over a selected map symbol.",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ink-meridian-ui.git",
+    "directory": "legend-lens"
+  },
+  "homepage": "https://brajesh31-dev.github.io/ink-meridian-ui/legend-lens/",
+  "bugs": {
+    "url": "https://github.com/brajesh31-dev/ink-meridian-ui/issues"
+  },
+  "exports": "./legend-lens.js",
+  "files": [
+    "legend-lens.js",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "cartography",
+    "web-components",
+    "animation",
+    "ui",
+    "accessible"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,15 @@
+# Ink Meridian UI
+> Eight original cartography instruments by Brajesh Kumar, MIT.
+
+- [README](README.md)
+- [Documentation](docs/README.md)
+- [API](docs/components.md)
+- [Live survey desk](https://brajesh31-dev.github.io/ink-meridian-ui/)
+- [Paper Compass](https://brajesh31-dev.github.io/ink-meridian-ui/paper-compass/): Drag a brass compass through a bearing, or set it with a native range. The needle takes the short arc.
+- [Longitude Resolver](https://brajesh31-dev.github.io/ink-meridian-ui/longitude-resolver/): Slide a brass vernier west or east across a marked meridian.
+- [Atlas Hinge](https://brajesh31-dev.github.io/ink-meridian-ui/atlas-hinge/): Advance through four atlas plates. Thin paper folds around a fixed brass hinge.
+- [Terrain Rating](https://brajesh31-dev.github.io/ink-meridian-ui/terrain-rating/): Choose one of five challenge levels. Relief marks step into position as ink stamps.
+- [Waypoint Thread](https://brajesh31-dev.github.io/ink-meridian-ui/waypoint-thread/): Join up to three named places in the order chosen. A red trace follows the anchors.
+- [Contour Scale](https://brajesh31-dev.github.io/ink-meridian-ui/contour-scale/): Increase the count of mapped contours; the graphite rings settle in ordered levels.
+- [Tide Gate](https://brajesh31-dev.github.io/ink-meridian-ui/tide-gate/): Lift a harbour lock and let water climb the quay after the gate moves.
+- [Legend Lens](https://brajesh31-dev.github.io/ink-meridian-ui/legend-lens/): Glide a brass-rimmed lens over a selected map symbol.

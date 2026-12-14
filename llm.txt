@@ -1,0 +1,3 @@
+# Ink Meridian UI
+
+See [llms.txt](llms.txt) for the documentation and component index.

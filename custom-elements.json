@@ -1,0 +1,229 @@
+{
+  "schemaVersion": "1.0.0",
+  "modules": [
+    {
+      "kind": "javascript-module",
+      "path": "paper-compass/paper-compass.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "InkMeridianPaperCompass",
+          "tagName": "ink-meridian-paper-compass",
+          "customElement": true,
+          "description": "Drag a brass compass through a bearing, or set it with a native range. The needle takes the short arc.",
+          "events": [
+            {
+              "name": "meridian-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "ink-meridian-paper-compass",
+          "declaration": {
+            "name": "InkMeridianPaperCompass",
+            "module": "paper-compass/paper-compass.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "longitude-resolver/longitude-resolver.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "InkMeridianLongitudeResolver",
+          "tagName": "ink-meridian-longitude-resolver",
+          "customElement": true,
+          "description": "Slide a brass vernier west or east across a marked meridian.",
+          "events": [
+            {
+              "name": "meridian-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "ink-meridian-longitude-resolver",
+          "declaration": {
+            "name": "InkMeridianLongitudeResolver",
+            "module": "longitude-resolver/longitude-resolver.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "atlas-hinge/atlas-hinge.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "InkMeridianAtlasHinge",
+          "tagName": "ink-meridian-atlas-hinge",
+          "customElement": true,
+          "description": "Advance through four atlas plates. Thin paper folds around a fixed brass hinge.",
+          "events": [
+            {
+              "name": "meridian-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "ink-meridian-atlas-hinge",
+          "declaration": {
+            "name": "InkMeridianAtlasHinge",
+            "module": "atlas-hinge/atlas-hinge.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "terrain-rating/terrain-rating.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "InkMeridianTerrainRating",
+          "tagName": "ink-meridian-terrain-rating",
+          "customElement": true,
+          "description": "Choose one of five challenge levels. Relief marks step into position as ink stamps.",
+          "events": [
+            {
+              "name": "meridian-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "ink-meridian-terrain-rating",
+          "declaration": {
+            "name": "InkMeridianTerrainRating",
+            "module": "terrain-rating/terrain-rating.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "waypoint-thread/waypoint-thread.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "InkMeridianWaypointThread",
+          "tagName": "ink-meridian-waypoint-thread",
+          "customElement": true,
+          "description": "Join up to three named places in the order chosen. A red trace follows the anchors.",
+          "events": [
+            {
+              "name": "meridian-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "ink-meridian-waypoint-thread",
+          "declaration": {
+            "name": "InkMeridianWaypointThread",
+            "module": "waypoint-thread/waypoint-thread.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "contour-scale/contour-scale.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "InkMeridianContourScale",
+          "tagName": "ink-meridian-contour-scale",
+          "customElement": true,
+          "description": "Increase the count of mapped contours; the graphite rings settle in ordered levels.",
+          "events": [
+            {
+              "name": "meridian-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "ink-meridian-contour-scale",
+          "declaration": {
+            "name": "InkMeridianContourScale",
+            "module": "contour-scale/contour-scale.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "tide-gate/tide-gate.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "InkMeridianTideGate",
+          "tagName": "ink-meridian-tide-gate",
+          "customElement": true,
+          "description": "Lift a harbour lock and let water climb the quay after the gate moves.",
+          "events": [
+            {
+              "name": "meridian-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "ink-meridian-tide-gate",
+          "declaration": {
+            "name": "InkMeridianTideGate",
+            "module": "tide-gate/tide-gate.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "legend-lens/legend-lens.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "InkMeridianLegendLens",
+          "tagName": "ink-meridian-legend-lens",
+          "customElement": true,
+          "description": "Glide a brass-rimmed lens over a selected map symbol.",
+          "events": [
+            {
+              "name": "meridian-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "ink-meridian-legend-lens",
+          "declaration": {
+            "name": "InkMeridianLegendLens",
+            "module": "legend-lens/legend-lens.js"
+          }
+        }
+      ]
+    }
+  ]
+}

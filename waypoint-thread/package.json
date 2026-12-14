@@ -1,0 +1,36 @@
+{
+  "name": "@brajesh31-dev/ink-meridian-ui-waypoint-thread",
+  "version": "1.0.0",
+  "description": "Join up to three named places in the order chosen. A red trace follows the anchors.",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ink-meridian-ui.git",
+    "directory": "waypoint-thread"
+  },
+  "homepage": "https://brajesh31-dev.github.io/ink-meridian-ui/waypoint-thread/",
+  "bugs": {
+    "url": "https://github.com/brajesh31-dev/ink-meridian-ui/issues"
+  },
+  "exports": "./waypoint-thread.js",
+  "files": [
+    "waypoint-thread.js",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "cartography",
+    "web-components",
+    "animation",
+    "ui",
+    "accessible"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

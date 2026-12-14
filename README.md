@@ -1,2 +1,59 @@
-# ink-meridian-ui
-Eight tactile, browser-native mapmaking controls with original paper and brass artwork and standalone packages.
+# Ink Meridian UI
+
+![Hand-drawn chart, brass compass and wind lines on a parchment field plate](docs/visuals/ink-meridian-hero.svg)
+
+**Eight instruments from a fictional surveyor's desk.** Pull a bearing around a compass rose, flip an atlas plate, or connect harbours with a length of red thread. Native Web Components with warm ink, paper grain and brass, authored by [Brajesh Kumar](https://github.com/brajesh31-dev).
+
+[Live survey desk](https://brajesh31-dev.github.io/ink-meridian-ui/) · [Quickstart](#quickstart) · [Documentation](docs/README.md) · [Distribution](docs/distribution.md)
+
+| **8 instruments** | **8 standalone demos** | **9 package manifests** | **MIT** |
+| --- | --- | --- | --- |
+| Actual native inputs | Inspect every tool independently | Eight leaves and one umbrella | Original code and vector art |
+
+## Instrument collection
+
+| Instrument | Study | Live | Separate package |
+| --- | --- | --- | --- |
+| [Paper Compass](paper-compass/README.md) | Drag a brass compass through a bearing, or set it with a native range. The needle takes the short arc. | [Try](https://brajesh31-dev.github.io/ink-meridian-ui/paper-compass/) | `@brajesh31-dev/ink-meridian-ui-paper-compass` |
+| [Longitude Resolver](longitude-resolver/README.md) | Slide a brass vernier west or east across a marked meridian. | [Try](https://brajesh31-dev.github.io/ink-meridian-ui/longitude-resolver/) | `@brajesh31-dev/ink-meridian-ui-longitude-resolver` |
+| [Atlas Hinge](atlas-hinge/README.md) | Advance through four atlas plates. Thin paper folds around a fixed brass hinge. | [Try](https://brajesh31-dev.github.io/ink-meridian-ui/atlas-hinge/) | `@brajesh31-dev/ink-meridian-ui-atlas-hinge` |
+| [Terrain Rating](terrain-rating/README.md) | Choose one of five challenge levels. Relief marks step into position as ink stamps. | [Try](https://brajesh31-dev.github.io/ink-meridian-ui/terrain-rating/) | `@brajesh31-dev/ink-meridian-ui-terrain-rating` |
+| [Waypoint Thread](waypoint-thread/README.md) | Join up to three named places in the order chosen. A red trace follows the anchors. | [Try](https://brajesh31-dev.github.io/ink-meridian-ui/waypoint-thread/) | `@brajesh31-dev/ink-meridian-ui-waypoint-thread` |
+| [Contour Scale](contour-scale/README.md) | Increase the count of mapped contours; the graphite rings settle in ordered levels. | [Try](https://brajesh31-dev.github.io/ink-meridian-ui/contour-scale/) | `@brajesh31-dev/ink-meridian-ui-contour-scale` |
+| [Tide Gate](tide-gate/README.md) | Lift a harbour lock and let water climb the quay after the gate moves. | [Try](https://brajesh31-dev.github.io/ink-meridian-ui/tide-gate/) | `@brajesh31-dev/ink-meridian-ui-tide-gate` |
+| [Legend Lens](legend-lens/README.md) | Glide a brass-rimmed lens over a selected map symbol. | [Try](https://brajesh31-dev.github.io/ink-meridian-ui/legend-lens/) | `@brajesh31-dev/ink-meridian-ui-legend-lens` |
+
+## Motion studies
+
+![Three handmade storyboards: heading spring, atlas hinge and lock reveal](docs/visuals/choreography.svg)
+
+*Original vector studies, not screenshots.* The compass follows the shortest angular arc, the atlas folds around a fixed hinge, and a lock arm rises before the waterline follows. The logical state stays usable without motion. See the [motion field notes](docs/choreography.md) and [accessibility guide](docs/accessibility.md).
+
+## Quickstart
+
+Serve over HTTP. Pages previews follow the deployed source; use a reviewed commit or a checksum-verified archive for production.
+
+~~~html
+<script type="module" src="https://brajesh31-dev.github.io/ink-meridian-ui/paper-compass/paper-compass.js"></script>
+<ink-meridian-paper-compass></ink-meridian-paper-compass>
+~~~
+
+~~~js
+import '@brajesh31-dev/ink-meridian-ui-paper-compass';
+const compass = document.querySelector('ink-meridian-paper-compass');
+compass.addEventListener('meridian-change', ({detail}) => console.log(detail.heading));
+~~~
+
+After `npm run pack`, install the selected verified archive from the checkout. Use [installation](docs/installation.md) for the eight names, authenticated registry setup, and all-controls import. Check [distribution](docs/distribution.md) before using a remote version.
+
+## Documentation
+
+| Start | Integrate | Maintain |
+| --- | --- | --- |
+| [Documentation index](docs/README.md) | [API & event payloads](docs/components.md) | [Verification](docs/verification.md) |
+| [Motion field notes](docs/choreography.md) | [Authoring callbacks](docs/authoring.md) | [Release checklist](docs/release.md) |
+| [Accessibility](docs/accessibility.md) | [Architecture](docs/architecture.md) | [Contributing](CONTRIBUTING.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) |
+
+Node 22+ for tools, Playwright and Chromium for browser verification. Local checks and package creation are not release, Pages or public registry proof. All geographic marks are fictional, not a source of accurate navigation.
+
+Original artwork and code © 2026 Brajesh Kumar. [MIT](LICENSE) · [Asset provenance](NOTICE).

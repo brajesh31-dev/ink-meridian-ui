@@ -1,0 +1,36 @@
+{
+  "name": "@brajesh31-dev/ink-meridian-ui-paper-compass",
+  "version": "1.0.0",
+  "description": "Drag a brass compass through a bearing, or set it with a native range. The needle takes the short arc.",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ink-meridian-ui.git",
+    "directory": "paper-compass"
+  },
+  "homepage": "https://brajesh31-dev.github.io/ink-meridian-ui/paper-compass/",
+  "bugs": {
+    "url": "https://github.com/brajesh31-dev/ink-meridian-ui/issues"
+  },
+  "exports": "./paper-compass.js",
+  "files": [
+    "paper-compass.js",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "cartography",
+    "web-components",
+    "animation",
+    "ui",
+    "accessible"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

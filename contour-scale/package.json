@@ -1,0 +1,36 @@
+{
+  "name": "@brajesh31-dev/ink-meridian-ui-contour-scale",
+  "version": "1.0.0",
+  "description": "Increase the count of mapped contours; the graphite rings settle in ordered levels.",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ink-meridian-ui.git",
+    "directory": "contour-scale"
+  },
+  "homepage": "https://brajesh31-dev.github.io/ink-meridian-ui/contour-scale/",
+  "bugs": {
+    "url": "https://github.com/brajesh31-dev/ink-meridian-ui/issues"
+  },
+  "exports": "./contour-scale.js",
+  "files": [
+    "contour-scale.js",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "cartography",
+    "web-components",
+    "animation",
+    "ui",
+    "accessible"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

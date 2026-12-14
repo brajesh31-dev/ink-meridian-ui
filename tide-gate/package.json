@@ -1,0 +1,36 @@
+{
+  "name": "@brajesh31-dev/ink-meridian-ui-tide-gate",
+  "version": "1.0.0",
+  "description": "Lift a harbour lock and let water climb the quay after the gate moves.",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ink-meridian-ui.git",
+    "directory": "tide-gate"
+  },
+  "homepage": "https://brajesh31-dev.github.io/ink-meridian-ui/tide-gate/",
+  "bugs": {
+    "url": "https://github.com/brajesh31-dev/ink-meridian-ui/issues"
+  },
+  "exports": "./tide-gate.js",
+  "files": [
+    "tide-gate.js",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "cartography",
+    "web-components",
+    "animation",
+    "ui",
+    "accessible"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

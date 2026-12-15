@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Survey ticket · Ink Meridian UI</title>
+<link rel="stylesheet" href="./ticket.css">
+<script type="module" src="./ticket.js"></script>
+</head>
+<body><main>
+<header><a href="../../">Back to Ink Meridian UI</a><p class="overline">Ink Meridian / field note 01</p><h1>Survey ticket</h1><p>Set a heading and connect the stops on the sample sheet. The ticket records only your accepted input, not the moving needle or trace.</p></header>
+<div class="tools"><section aria-labelledby="bearing"><h2 id="bearing">1. Set a bearing</h2><ink-meridian-paper-compass></ink-meridian-paper-compass></section>
+<section aria-labelledby="stops"><h2 id="stops">2. Thread the stops</h2><ink-meridian-waypoint-thread></ink-meridian-waypoint-thread></section></div>
+<section aria-labelledby="record"><p class="overline">Accepted inputs / local only</p><h2 id="record">3. Review the route note</h2>
+<output id="route" role="status" aria-live="polite" aria-atomic="true">Bearing 000° · No stops selected</output>
+<p>All stops are fictional. This note does not provide a route or navigation advice.</p>
+<button id="reset" type="button">Clear survey ticket</button><button id="print" type="button">Print ticket</button>
+</section></main></body></html>

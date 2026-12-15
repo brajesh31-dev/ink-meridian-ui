@@ -122,6 +122,21 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
   assert.equal(await mobileAtlas.locator('output').textContent(),'02 / Pine ridge');
   assert.equal(await mobileAtlas.locator('.turned').evaluate(el=>getComputedStyle(el).animationName),'none');
 
+  await phone.goto(host+'/examples/survey-ticket/');
+  const route=phone.locator('#route');
+  const surveyCompass=phone.locator('ink-meridian-paper-compass');
+  const surveyThread=phone.locator('ink-meridian-waypoint-thread');
+  await surveyCompass.getByRole('slider').focus();
+  await phone.keyboard.press('ArrowRight');
+  assert.equal(await route.textContent(),'Bearing 001° · No stops selected');
+  await surveyThread.locator('button[data-pin="ridge"]').tap();
+  await surveyThread.locator('button[data-pin="harbour"]').tap();
+  assert.equal(await route.textContent(),'Bearing 001° · Ridge → Harbour');
+  await phone.evaluate(()=>{window.surveyEvents=0;document.addEventListener('meridian-change',()=>window.surveyEvents++)});
+  await phone.getByRole('button',{name:'Clear survey ticket'}).tap();
+  assert.equal(await route.textContent(),'Bearing 000° · No stops selected');
+  assert.equal(await phone.evaluate(()=>window.surveyEvents),0);
+  assert.equal(await phone.evaluate(()=>document.documentElement.scrollWidth),390);
   for(const slug of [...components,'umbrella']){
     await page.goto(host+'/test-install/'+slug);
     await page.waitForFunction(t=>customElements.get(t),tag(slug==='umbrella'?components[0]:slug));

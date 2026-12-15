@@ -25,3 +25,5 @@ Check actual keyboard, mouse, touch and reduced motion in the root and independe
 | Package registry | Exact scoped name and version resolve in the intended registry and an isolated install imports only the documented component. |
 
 If Pages still reports an earlier commit, check the deployment status before debugging the UI. An earlier site or a passing offline archive install alone is not evidence that publication finished.
+
+The built survey ticket is verified at 390px: accept a keyboard heading, choose two distinct stops in a deliberate order, then reset without emitting a component event. Validate every relative guide path and its source-first README index. Inspect Dependabot, CodeQL, secrets, and malware results as separate release gates. An individual workflow success doesn't clear an unresolved alert; use GitHub's native views as well.

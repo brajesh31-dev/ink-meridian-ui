@@ -1,0 +1,17 @@
+name: Instrument or gallery bug
+description: Report a reproducible defect in an instrument, demo, or package.
+title: "[Bug]: "
+body:
+  - type: input
+    id: scope
+    attributes:
+      label: Instrument or demo route, release or commit, and browser
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Steps, expected result, and observed behavior
+      description: Describe the input type and reduced-motion setting. Use fictitious routes and remove credentials.
+    validations:
+      required: true

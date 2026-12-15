@@ -1,10 +1,23 @@
-# Contributing
+# Contributing to Ink Meridian 🧭
 
-Start with the affected instrument’s standalone demo, not the gallery. Use [architecture](docs/architecture.md) to locate the instrument and [authoring callbacks](docs/authoring.md) to check how applications consume its state.
+## Reproduce first
 
-1. Record the tag, input route, exact value or selection, and expected behavior. For Paper Compass, try a bearing on both sides of north and a cancelled drag. For Waypoint Thread, record the order in which the places were selected.
-2. Preserve the native keyboard and touch alternative, accessible names, event payload and reduced-motion endpoint. Treat changes to an event, tag or property as integration changes and update the component README and tests.
-3. Follow [verification](docs/verification.md). Check the standalone route, gallery and isolated archive, not just the working copy. In the PR, identify which checks ran and which did not.
-4. Keep one file per commit. Do not edit generated dist or archives by hand. Keep original work and document explicitly permitted material in [NOTICE](NOTICE).
+Compare the original gallery and the standalone route before editing. A heading may look like it overshot while the needle settles, even though the accepted value is correct. Atlas, tide and relief effects have different timelines for a reason. State whether a report is about a value, a frame, focus, pointer cancellation, package registration or a host's event handler.
 
-The instruments illustrate fictional geography; do not introduce claims about real locations, headings, tide tables or navigation accuracy.
+Use Node 22+ and follow [Verification](docs/verification.md) to install Chromium tooling outside the package. Run the unit contracts, Pages build, pack, checksum check and browser suite. The runtime has no third-party libraries. Use the sample art for demonstrations and check both desktop and a 390px viewport when modifying layout. For accessibility, capture the actual input path tenable without a pointer.
+
+## Preserve the instrument
+
+| Change | Before sending a PR |
+| --- | --- |
+| Compass pointer behavior | Test press/drag/release, touch cancel, heading around the wrap seam, native keyboard, and reduced motion. A canceled drag must not update the host ticket. |
+| Atlas, gate or lens choreography | Check semantic state before judging the visual effect. In reduced motion the same state should remain reachable. |
+| Waypoint sequence | Check that selected order and removals are correct, and that direct property restoration remains silent. |
+| Packaging | Test the intended role of every affected leaf and make sure the umbrella still registers eight tags. |
+| Documentation | Check example commands, links, distribution claims, and screenshots. Preserve the original attribution and fictional-data distinction. |
+
+## Review and ship
+
+Make small, focused changes with one file per meaningful commit. Add an issue or PR with the affected route, current and expected behavior, evidence and known limitations. Include the version and distinguish browser failures from environment setup. Add tests for accepted state, not just timing in one demonstration. If a public API changes, update the component manifest, [API](docs/components.md), supporting guide and changelog together. Do not add an outside resource just for decoration.
+
+Use the accessibility or documentation form for those cases. Never add credentials, actual coordinates or unnecessary private content to an issue. Report vulnerabilities under [Security](SECURITY.md). Release and registry workflows are not testing commands and must not be invoked to verify an unapproved change. See [Release](docs/release.md) for exact-source evidence.

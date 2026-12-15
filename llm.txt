@@ -1,3 +1,7 @@
 # Ink Meridian UI
 
 See [llms.txt](llms.txt) for the documentation and component index.
+
+- [Survey ticket integration](examples/survey-ticket/index.html): compose two original controls with accepted values.
+- [Compatibility](COMPATIBILITY.md): browser and scope boundaries.
+- [Project checklist](docs/PROJECT-CHECKLIST.md): maintenance verification and publication limits.

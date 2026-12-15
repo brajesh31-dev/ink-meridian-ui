@@ -13,3 +13,7 @@
 - [Contour Scale](https://brajesh31-dev.github.io/ink-meridian-ui/contour-scale/): Increase the count of mapped contours; the graphite rings settle in ordered levels.
 - [Tide Gate](https://brajesh31-dev.github.io/ink-meridian-ui/tide-gate/): Lift a harbour lock and let water climb the quay after the gate moves.
 - [Legend Lens](https://brajesh31-dev.github.io/ink-meridian-ui/legend-lens/): Glide a brass-rimmed lens over a selected map symbol.
+
+- [Survey ticket integration](examples/survey-ticket/index.html): compose two original controls with accepted values.
+- [Compatibility](COMPATIBILITY.md): browser and scope boundaries.
+- [Project checklist](docs/PROJECT-CHECKLIST.md): maintenance verification and publication limits.

@@ -15,6 +15,15 @@
 | --- | --- | --- | --- |
 | Actual native inputs | Inspect every tool independently | Eight leaves and one umbrella | Original code and vector art |
 
+## Contents
+
+1. [Instrument collection](#instrument-collection)
+2. [Motion studies](#motion-studies)
+3. [Quickstart](#quickstart)
+4. [Build a survey ticket](#build-a-survey-ticket)
+5. [Documentation](#documentation)
+6. [Release channels and limits](#release-channels-and-limits)
+
 ## Instrument collection
 
 | Instrument | Study | Live | Separate package |
@@ -51,6 +60,12 @@ compass.addEventListener('meridian-change', ({detail}) => console.log(detail.hea
 
 After `npm run pack`, install the selected verified archive from the checkout. Use [installation](docs/installation.md) for the eight names, authenticated registry setup, and all-controls import. Check [distribution](docs/distribution.md) before using a remote version.
 
+## Build a survey ticket
+
+🧭 [Open the survey ticket](https://brajesh31-dev.github.io/ink-meridian-ui/examples/survey-ticket/) to combine the existing Paper Compass and Waypoint Thread into one printable field note. The heading and stop order update independently. A canceled compass gesture does not change the accepted note, and clearing the note restores both controls silently before refreshing one readout. The [example source](examples/survey-ticket/index.html) uses the public element APIs only.
+
+The instruments share the `meridian-change` event name, not the same payload. Listen on each intended element and use its accepted state. See the [API catalog](docs/components.md) for the precise shape and the [architecture flowchart](docs/architecture.md) for the route from input to output.
+
 ## Documentation
 
 | Start | Integrate | Maintain |
@@ -60,5 +75,12 @@ After `npm run pack`, install the selected verified archive from the checkout. U
 | [Accessibility](docs/accessibility.md) | [Architecture](docs/architecture.md) | [Contributing](CONTRIBUTING.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) |
 
 Node 22+ for tools, Playwright and Chromium for browser verification. Local checks and package creation are not release, Pages or public registry proof. All geographic marks are fictional, not a source of accurate navigation.
+
+## Release channels and limits
+
+- [GitHub Pages](https://brajesh31-dev.github.io/ink-meridian-ui/) is a hands-on gallery and carries a source revision marker. It is independent of the package registry.
+- The [existing v1.0.0 release](https://github.com/brajesh31-dev/ink-meridian-ui/releases/tag/v1.0.0) contains the umbrella and eight leaf archives plus a checksum manifest. Preserve the tag and validate the actual downloads before use.
+- [GitHub Packages](https://github.com/brajesh31-dev/ink-meridian-ui/packages) uses the scoped GitHub registry. A tarball compatible with npm is not evidence of a public npmjs.com publication.
+- [Compatibility](COMPATIBILITY.md), [privacy](PRIVACY.md), and [limits of use](DISCLAIMER.md) cover browser and fictional-data boundaries. The [maintainer guide](MAINTAINERS.md) and [code of conduct](CODE_OF_CONDUCT.md) cover collaboration.
 
 Original artwork and code © 2026 Brajesh Kumar. [MIT](LICENSE) · [Asset provenance](NOTICE).
